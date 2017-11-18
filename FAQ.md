@@ -126,8 +126,8 @@ MsgBox(0,"Ohai","hello")
 ... will end up with a detection rate of [6/67](https://www.virustotal.com/#/file/75dceb26f48249dc3a6cef461d5e38b573fed9461039d462f7764a6172e004f7/detection)!
 
 The third reason - I don't wanna impute anyone anything - is VirusTotal itself. 
-Imagine you are an antivirus developer and have to compete against 66 others. If you detect a virus, it wills show at the very top on VirusTotal. 
+Imagine you are an antivirus developer and have to compete against 66 others. If you detect a virus, it will show at the very top on VirusTotal. 
 
-People will think "oh wow, only THIS antivirus was able detected something - it must be the best, I'll buy it!" I can imagine (again, not imputing anything) that some antivirus developers use this mindset to detect everything that's even *remotely* suspicious.
+People will think "oh wow, only THIS antivirus was able to detect something - it must be the best, I'll buy it!" I can imagine (again, not imputing anything) that some antivirus developers use this mindset to detect everything that's even *remotely* suspicious.
 
 If you're still not convinced - get [AutoIt](https://www.autoitscript.com/site/autoit/downloads/) and [SciTE IDE](https://www.autoitscript.com/site/autoit-script-editor/downloads/) and compile it yourself :)
