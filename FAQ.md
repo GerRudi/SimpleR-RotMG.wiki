@@ -5,6 +5,7 @@
 - [Can this get me banned?](#can-this-get-me-banned)
 - [What is the difference between all the fullscreen modes? (+Troubleshooting)](#whats-the-difference-between-all-the-fullscreen-modes)
 - [Why isn't my custom cursor working?](#why-isnt-my-custom-cursor-working)
+- [About VirusTotal.com](#about-virustotalcom)
 
 # What programming language was used to develop this?
 Both the game wrapper and settings were developed using [AutoIt scripting language](https://www.autoitscript.com/s).
@@ -94,3 +95,39 @@ Your **monitor** has a built in scaling feature - please read your user manual. 
 # Why isn't my custom cursor working?
 
 Please **DISABLE** the games' own custom cursor option: Settings -> Graphics -> Custom Cursor "OFF"
+
+# About VirusTotal.com
+
+If you're a careful person like me, you don't download any random file from the internet - good! 
+You probably went on VirusTotal.com and analzyed the [SimpleR.exe](https://www.virustotal.com/#/file/a214d8041514de9bca58ab12cb3d9a8daa7910411026987a22787895c98d2bc0/detection) and [Settings.exe](https://www.virustotal.com/#/file/922b46dcfe8196fb87c39409429375ef0f06cd8fd5022e970eb47193025eb436/detection). 
+
+Result: 3/67 Antivirus programs detected the files as "Unsafe". These are so called "false-positives" and have several reasons. 
+
+A little technical background: This software is written using AutoIt. When compiling an .au3 file to .exe, it's not *really* "compiling" the file. Instead, It takes an AutoIt interpreter exe and appends a stripped version of your code to it. That means the "base" of every AutoIt .exe file is the same. Of course, some script kiddies will also use AutoIt to create their sick hax clients and Antivirus software may detect these parallels. Another reason is the compression. Some Antivirus may say "if you compress your file, you have something to hide". I used Low and Normal compression for the SimpleR files but this still can get detected as compression. 
+
+Example: This HelloWorld code with normal compression:
+
+```#Region ;**** Directives created by AutoIt3Wrapper_GUI ****
+#AutoIt3Wrapper_Compression=1
+#EndRegion ;**** Directives created by AutoIt3Wrapper_GUI ****
+#cs ----------------------------------------------------------------------------
+
+ AutoIt Version: 3.3.14.2
+ Author:         myName
+
+ Script Function:
+	Template AutoIt script.
+
+#ce ----------------------------------------------------------------------------
+
+; Script Start - Add your code below here
+MsgBox(0,"Ohai","hello")
+```
+... will end up with a detection rate of [6/67](https://www.virustotal.com/#/file/75dceb26f48249dc3a6cef461d5e38b573fed9461039d462f7764a6172e004f7/detection)!
+
+The third reason - I don't wanna impute anyone anything - is VirusTotal itself. 
+Imagine you are an antivirus developer and have to compete against 66 others. If you detect a virus, it wills show at the very top on VirusTotal. 
+
+People will think "oh wow, only THIS antivirus was able detected something - it must be the best, I'll buy it!" I can imagine (again, not imputing anything) that some antivirus developers use this mindset to detect everything that's even *remotely* suspicious.
+
+If you're still not convinced - get [AutoIt](https://www.autoitscript.com/site/autoit/downloads/) and [SciTE IDE](https://www.autoitscript.com/site/autoit-script-editor/downloads/) and compile it yourself :)
