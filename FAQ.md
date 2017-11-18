@@ -4,6 +4,7 @@
 - [How to play with my Kongregate account?](#how-to-play-with-my-kongregate-account)
 - [Can this get me banned?](#can-this-get-me-banned)
 - [What is the difference between "Fullscreen", "Maximizing in 4:3 aspect ratio" and "Actual 4:3 Fullscreen?"](#whats-the-difference-between-all-the-fullscreen-modes)
+- [Why isn't my custom cursor working?](#why-isnt-my-custom-cursor-working)
 
 # What programming language was used to develop this?
 Both the game wrapper and settings were developed using [AutoIt scripting language](https://www.autoitscript.com/s).
@@ -43,3 +44,7 @@ Possible fixes:
 **AMD graphics card:** See [AMD Support site](https://support.amd.com/en-us/kb-articles/Pages/UnableToSetGPUScaling.aspx)
 
 Your **monitor** has a built in scaling feature - please read your user manual. This option has to be changed in the on-screen menu of your monitor. <br/>Example for common Acer Monitors: Open the menu -> Navigate to Settings -> Change "Wide mode" to "Aspect"
+
+# Why isn't my custom cursor working?
+
+Please **DISABLE** the games' own custom cursor option: Settings -> Graphics -> Custom Cursor "OFF"
