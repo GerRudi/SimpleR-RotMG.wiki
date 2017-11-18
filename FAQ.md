@@ -3,7 +3,7 @@
 - [How can I help / report a bug / request a feature?](#how-can-i-help--report-a-bug--request-a-feature)
 - [How to play with my Kongregate account?](#how-to-play-with-my-kongregate-account)
 - [Can this get me banned?](#can-this-get-me-banned)
-- [What is the difference between "Fullscreen", "Maximizing in 4:3 aspect ratio" and "Actual 4:3 Fullscreen?"](#whats-the-difference-between-all-the-fullscreen-modes)
+- [What is the difference between all the fullscreen modes? (+Troubleshooting)](#whats-the-difference-between-all-the-fullscreen-modes)
 - [Why isn't my custom cursor working?](#why-isnt-my-custom-cursor-working)
 
 # What programming language was used to develop this?
