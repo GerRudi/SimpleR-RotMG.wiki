@@ -62,9 +62,9 @@ We only need a few parameters from this link:
 - `&kongregate_game_auth_token=abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123`
 - `&kongregate_api_path=https%3A%2F%2Fchat.kongregate.com%2Fflash%2FAPI_AS3_cabc12345abc12345abc1234567.swf`
 
-Finally, we combine these parameters and add a `?` in the beginning
+Finally, we combine these parameters,  add a `?` in the beginning and remove the first '&'
 
-> ?&kongregate_username=USERNAME&kongregate_user_id=12345678&kongregate_game_auth_token=abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123&kongregate_api_path=https%3A%2F%2Fchat.kongregate.com%2Fflash%2FAPI_AS3_cabc12345abc12345abc1234567.swf
+> ?kongregate_username=USERNAME&kongregate_user_id=12345678&kongregate_game_auth_token=abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123&kongregate_api_path=https%3A%2F%2Fchat.kongregate.com%2Fflash%2FAPI_AS3_cabc12345abc12345abc1234567.swf
 
 Open the settings -> Others -> Toggle **Play with Kongregate** and paste your parameters
 
