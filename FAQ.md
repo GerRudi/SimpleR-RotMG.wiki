@@ -6,6 +6,7 @@
 - [What is the difference between all the fullscreen modes? (+Troubleshooting)](#whats-the-difference-between-all-the-fullscreen-modes)
 - [Why isn't my custom cursor working?](#why-isnt-my-custom-cursor-working)
 - [About VirusTotal.com](#about-virustotalcom)
+- [How do I update to the latest SimpleR version while keeping all preferences?](#how-to-update-simpler-without-losing-all-my-settings)
 
 # What programming language was used to develop this?
 Both the game wrapper and settings were developed using [AutoIt scripting language](https://www.autoitscript.com/s).
@@ -131,3 +132,8 @@ Imagine you are an antivirus developer and have to compete against 66 others. If
 People will think "oh wow, only THIS antivirus was able to detect something - it must be the best, I'll buy it!" I can imagine (again, not imputing anything) that some antivirus developers use this mindset to detect everything that's even *remotely* suspicious.
 
 If you're still not convinced - get [AutoIt](https://www.autoitscript.com/site/autoit/downloads/) and [SciTE IDE](https://www.autoitscript.com/site/autoit-script-editor/downloads/) and compile it yourself :)
+
+
+# How to update SimpleR without losing all my settings? 
+
+Just download the new version and replace your old SimpleR.exe and Settings.exe with the new ones.
