@@ -56,7 +56,7 @@ You should end up with a link **similar** to this:
 
 `http://www.realmofthemadgod.com/kongregate.html?DO_NOT_SHARE_THIS_LINK=1&kongregate_username=USERNAME&kongregate_user_id=12345678&kongregate_game_auth_token=abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123&kongregate_game_id=127641&kongregate_host=https%3A%2F%2Fwww.kongregate.com&kongregate_game_url=http%3A%2F%2Fwww.kongregate.com%2Fgames%2FWild_Shadow%2Frealm-of-the-mad-god&kongregate_api_host=https%3A%2F%2Fapi.kongregate.com&kongregate_channel_id=abc12345-abc123-abc1-abc12-abc1234567&kongregate_api_path=https%3A%2F%2Fchat.kongregate.com%2Fflash%2FAPI_AS3_cabc12345abc12345abc1234567.swf&kongregate_ansible_path&kongregate_preview=false&kongregate_game_version=987654321&kongregate_language=en&preview=false&kongregate_split_treatments=none&kongregate=true&kongregate_svid=abc12345-abc123-abc1-abc12-abc1234567&kongregate_analytics_mode&kongregate_debug_level&kongregate_js_api=true&kongregate_flash_postmessage=true&KEEP_THIS_DATA_PRIVATE=1`
 
-Open the settings -> Others -> Toggle **Play with Kongregate** and paste your parameters
+Open the settings -> Others -> Toggle **Play with Kongregate** and paste your link
 
 # Can this get me banned?
 This is **not** a hacked client! The game itself is untouched and the program is only a wrapper around the original client. 
